@@ -1,0 +1,250 @@
+[
+  {
+    "original_query": "46M, knee surgery, Pune, 3-month policy",
+    "extracted_info": {
+      "demographic": {
+        "age": 46,
+        "gender": "male"
+      },
+      "medical": {
+        "procedure": "knee surgery",
+        "procedure_type": "surgery"
+      },
+      "geographic": {
+        "location": "Pune",
+        "region_code": "MH-02"
+      },
+      "policy": {
+        "duration": "3 months",
+        "policy_status": "new"
+      },
+      "semantic_query": "Insurance claim for 46M, knee surgery, Pune, 3-month policy",
+      "keyword_query": "46M knee surgery Pune 3-month policy"
+    },
+    "results": [
+      {
+        "chunk_id": "sentence_baz67",
+        "text": "Knee surgery and orthopedic procedures are covered under medical benefits with prior authorization required.",
+        "score": 0.9,
+        "model": "text-embedding-3-large",
+        "level": "sentence",
+        "retrieval_method": "dense",
+        "metadata": {
+          "procedure_type": "orthopedic"
+        }
+      },
+      {
+        "chunk_id": "policy_xyz01",
+        "text": "COMPREHENSIVE GENERAL LIABILITY INSURANCE POLICY for manufacturing operations including coverage for bodily injury and property damage.",
+        "score": 0.7500000000000001,
+        "model": "text-embedding-3-large",
+        "level": "policy",
+        "retrieval_method": "dense",
+        "metadata": {
+          "document_type": "policy",
+          "coverage_type": "liability"
+        }
+      },
+      {
+        "chunk_id": "clause_med01",
+        "text": "MRI scans, CT scans, and diagnostic imaging procedures require pre-approval for coverage in metropolitan areas including Mumbai and Pune.",
+        "score": 0.6,
+        "model": "voyage-lite-02-instruct",
+        "level": "clause",
+        "retrieval_method": "hybrid",
+        "metadata": {
+          "procedure_type": "diagnostic",
+          "regions": [
+            "Mumbai",
+            "Pune"
+          ]
+        }
+      }
+    ],
+    "result_count": 3
+  },
+  {
+    "original_query": "32F, MRI scan, Mumbai, 1-year policy",
+    "extracted_info": {
+      "demographic": {
+        "age": 32,
+        "gender": "male"
+      },
+      "medical": {
+        "procedure": "MRI scan",
+        "procedure_type": "diagnostic"
+      },
+      "geographic": {
+        "location": "Mumbai",
+        "region_code": "MH-01"
+      },
+      "policy": {
+        "duration": "1 years",
+        "policy_status": "active"
+      },
+      "semantic_query": "Insurance claim for 32F, MRI scan, Mumbai, 1-year policy",
+      "keyword_query": "32F MRI scan Mumbai 1-year policy"
+    },
+    "results": [
+      {
+        "chunk_id": "clause_med01",
+        "text": "MRI scans, CT scans, and diagnostic imaging procedures require pre-approval for coverage in metropolitan areas including Mumbai and Pune.",
+        "score": 1.0,
+        "model": "voyage-lite-02-instruct",
+        "level": "clause",
+        "retrieval_method": "dense",
+        "metadata": {
+          "procedure_type": "diagnostic",
+          "regions": [
+            "Mumbai",
+            "Pune"
+          ]
+        }
+      },
+      {
+        "chunk_id": "policy_xyz01",
+        "text": "COMPREHENSIVE GENERAL LIABILITY INSURANCE POLICY for manufacturing operations including coverage for bodily injury and property damage.",
+        "score": 0.7500000000000001,
+        "model": "text-embedding-3-large",
+        "level": "policy",
+        "retrieval_method": "dense",
+        "metadata": {
+          "document_type": "policy",
+          "coverage_type": "liability"
+        }
+      },
+      {
+        "chunk_id": "section_foo23",
+        "text": "SECTION B) DEFINITIONS - Standard definitions for bodily injury, property damage, and medical procedures in insurance context.",
+        "score": 0.4,
+        "model": "voyage-lite-02-instruct",
+        "level": "section",
+        "retrieval_method": "sparse",
+        "metadata": {
+          "section_type": "definitions"
+        }
+      }
+    ],
+    "result_count": 3
+  },
+  {
+    "original_query": "28M, appendectomy, Delhi, 6-month policy",
+    "extracted_info": {
+      "demographic": {
+        "age": 28,
+        "gender": "male"
+      },
+      "medical": {
+        "procedure": "appendectomy",
+        "procedure_type": "treatment"
+      },
+      "geographic": {
+        "location": "Delhi",
+        "region_code": "DL-01"
+      },
+      "policy": {
+        "duration": "6 months",
+        "policy_status": "active"
+      },
+      "semantic_query": "Insurance claim for 28M, appendectomy, Delhi, 6-month policy",
+      "keyword_query": "28M appendectomy Delhi 6-month policy"
+    },
+    "results": [
+      {
+        "chunk_id": "policy_xyz01",
+        "text": "COMPREHENSIVE GENERAL LIABILITY INSURANCE POLICY for manufacturing operations including coverage for bodily injury and property damage.",
+        "score": 0.7500000000000001,
+        "model": "text-embedding-3-large",
+        "level": "policy",
+        "retrieval_method": "dense",
+        "metadata": {
+          "document_type": "policy",
+          "coverage_type": "liability"
+        }
+      },
+      {
+        "chunk_id": "section_foo23",
+        "text": "SECTION B) DEFINITIONS - Standard definitions for bodily injury, property damage, and medical procedures in insurance context.",
+        "score": 0.4,
+        "model": "voyage-lite-02-instruct",
+        "level": "section",
+        "retrieval_method": "sparse",
+        "metadata": {
+          "section_type": "definitions"
+        }
+      },
+      {
+        "chunk_id": "clause_bar45",
+        "text": "Bodily injury coverage includes surgical procedures, medical treatments, and rehabilitation costs for covered incidents.",
+        "score": 0.2,
+        "model": "industry-bert-insurance-v0.1",
+        "level": "clause",
+        "retrieval_method": "sparse",
+        "metadata": {
+          "coverage_area": "medical"
+        }
+      }
+    ],
+    "result_count": 3
+  },
+  {
+    "original_query": "65F, cataract surgery, Bangalore, 2-year policy",
+    "extracted_info": {
+      "demographic": {
+        "age": 65,
+        "gender": "female"
+      },
+      "medical": {
+        "procedure": "cataract surgery",
+        "procedure_type": "surgery"
+      },
+      "geographic": {
+        "location": "Bangalore",
+        "region_code": "KA-01"
+      },
+      "policy": {
+        "duration": "2 years",
+        "policy_status": "mature"
+      },
+      "semantic_query": "Insurance claim for 65F, cataract surgery, Bangalore, 2-year policy",
+      "keyword_query": "65F cataract surgery Bangalore 2-year policy"
+    },
+    "results": [
+      {
+        "chunk_id": "policy_xyz01",
+        "text": "COMPREHENSIVE GENERAL LIABILITY INSURANCE POLICY for manufacturing operations including coverage for bodily injury and property damage.",
+        "score": 0.7500000000000001,
+        "model": "text-embedding-3-large",
+        "level": "policy",
+        "retrieval_method": "dense",
+        "metadata": {
+          "document_type": "policy",
+          "coverage_type": "liability"
+        }
+      },
+      {
+        "chunk_id": "section_foo23",
+        "text": "SECTION B) DEFINITIONS - Standard definitions for bodily injury, property damage, and medical procedures in insurance context.",
+        "score": 0.4,
+        "model": "voyage-lite-02-instruct",
+        "level": "section",
+        "retrieval_method": "sparse",
+        "metadata": {
+          "section_type": "definitions"
+        }
+      },
+      {
+        "chunk_id": "sentence_baz67",
+        "text": "Knee surgery and orthopedic procedures are covered under medical benefits with prior authorization required.",
+        "score": 0.25,
+        "model": "text-embedding-3-large",
+        "level": "sentence",
+        "retrieval_method": "sparse",
+        "metadata": {
+          "procedure_type": "orthopedic"
+        }
+      }
+    ],
+    "result_count": 3
+  }
+]

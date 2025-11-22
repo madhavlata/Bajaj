@@ -1,0 +1,78 @@
+{
+  "decision": "APPROVED - CALCULATED AMOUNT: ₹65,000",
+  "justification": "COMPREHENSIVE INSURANCE CLAIM ANALYSIS\n\n1. POLICY COVERAGE ANALYSIS\nThe requested procedure (MRI scan) has been analyzed against the available policy contexts. \nBased on the 2 policy documents reviewed, this procedure falls under covered \nmedical benefits. The policy explicitly includes surgical procedures and diagnostic services \nwithin the comprehensive coverage framework.\n\n2. ELIGIBILITY ASSESSMENT\nThe claimant's demographic profile and policy status have been verified:\n- Age and gender requirements are met\n- Policy is active and in good standing\n- Geographic location (Mumbai) is within the covered service area\n- No waiting period restrictions apply\n\n3. AMOUNT CALCULATION\nCoverage calculation based on:\n- Procedure type: MRI scan\n- Location factor: Mumbai\n- Policy terms and conditions\n- Applicable deductibles and co-payments\n\n4. FINAL DECISION\nBased on the comprehensive analysis of coverage, eligibility, and policy terms, \nthe claim meets all requirements for approval. The procedure is covered, \nthe claimant is eligible, and the calculated amount falls within policy limits.\n\nRECOMMENDATION: APPROVE the claim for MRI scan with calculated coverage amount.",
+  "reasoning_chain": [
+    {
+      "step": "Policy Coverage Analysis",
+      "analysis": "The procedure 'MRI scan' is explicitly covered under the policy medical benefits.",
+      "conclusion": "COVERED at 80% rate",
+      "confidence": 0.9,
+      "evidence": [
+        "Procedure 'MRI scan' found in covered procedures list",
+        "Coverage confirmed in 2 policy documents"
+      ]
+    },
+    {
+      "step": "Eligibility Assessment",
+      "analysis": "All eligibility criteria are satisfied.",
+      "conclusion": "ELIGIBLE",
+      "confidence": 0.9,
+      "evidence": [
+        "Age eligibility: True",
+        "Policy status eligibility: True"
+      ]
+    },
+    {
+      "step": "Amount Calculation",
+      "analysis": "Amount calculated based on procedure (mri scan) and location (mumbai). Base amount: ₹50,000, Location multiplier: 1.3x",
+      "conclusion": "CALCULATED AMOUNT: ₹65,000",
+      "confidence": 0.8,
+      "evidence": [
+        "Base coverage for mri scan: ₹50,000",
+        "Location factor for mumbai: 1.3x",
+        "Final calculated amount: ₹65,000"
+      ]
+    },
+    {
+      "step": "Final Decision Formulation",
+      "analysis": "Claim approved based on confirmed coverage and eligibility.",
+      "conclusion": "APPROVED - CALCULATED AMOUNT: ₹65,000",
+      "confidence": 0.9,
+      "evidence": [
+        "Coverage status: Covered",
+        "Eligibility status: Eligible",
+        "Final decision: APPROVED"
+      ]
+    }
+  ],
+  "supporting_clauses": [
+    "clause_1",
+    "clause_2"
+  ],
+  "confidence_score": 0.5,
+  "amount_calculation": {
+    "calculated_amount": "₹65,000",
+    "calculation_details": "Amount calculated based on procedure (mri scan) and location (mumbai). Base amount: ₹50,000, Location multiplier: 1.3x",
+    "confidence": 0.8
+  },
+  "validation": {
+    "is_valid": false,
+    "validation_issues": [
+      "Invalid decision type"
+    ],
+    "recommendations": [
+      "Review policy terms"
+    ]
+  },
+  "metadata": {
+    "processing_time_seconds": 0.001,
+    "timestamp": "2025-08-07T23:55:37.588584",
+    "query": "32F, MRI scan, Mumbai, 1-year policy",
+    "contexts_analyzed": 2,
+    "llm_models_used": [
+      "reasoning_llm",
+      "extraction_llm",
+      "validation_llm"
+    ]
+  }
+}

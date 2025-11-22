@@ -1,0 +1,62 @@
+{
+  "original_query": "32F, MRI scan in Mumbai, 1 year old insurance policy",
+  "extracted_information": {
+    "demographic": {
+      "age": 32,
+      "gender": "male"
+    },
+    "medical": {
+      "procedure": "MRI scan",
+      "procedure_type": "diagnostic"
+    },
+    "geographic": {
+      "location": "Mumbai",
+      "region_code": "MH-01"
+    },
+    "policy": {
+      "duration": "1 years",
+      "policy_status": "active"
+    },
+    "semantic_query": "Insurance claim for 32F, MRI scan in Mumbai, 1 year old insurance policy",
+    "keyword_query": "32F MRI scan Mumbai year insurance policy"
+  },
+  "retrieval_results": [
+    {
+      "chunk_id": "policy_xyz01",
+      "text": "COMPREHENSIVE GENERAL LIABILITY INSURANCE POLICY for manufacturing operations including coverage for bodily injury and property damage.",
+      "score": 1.0,
+      "model": "text-embedding-3-large",
+      "level": "policy",
+      "retrieval_method": "dense"
+    },
+    {
+      "chunk_id": "clause_med01",
+      "text": "MRI scans, CT scans, and diagnostic imaging procedures require pre-approval for coverage in metropolitan areas including Mumbai and Pune.",
+      "score": 1.0,
+      "model": "voyage-lite-02-instruct",
+      "level": "clause",
+      "retrieval_method": "dense"
+    },
+    {
+      "chunk_id": "section_foo23",
+      "text": "SECTION B) DEFINITIONS - Standard definitions for bodily injury, property damage, and medical procedures in insurance context.",
+      "score": 0.9500000000000001,
+      "model": "voyage-lite-02-instruct",
+      "level": "section",
+      "retrieval_method": "dense"
+    },
+    {
+      "chunk_id": "clause_bar45",
+      "text": "Bodily injury coverage includes surgical procedures, medical treatments, and rehabilitation costs for covered incidents.",
+      "score": 0.4,
+      "model": "industry-bert-insurance-v0.1",
+      "level": "clause",
+      "retrieval_method": "sparse"
+    }
+  ],
+  "pipeline_metadata": {
+    "processing_time_seconds": 0.001522,
+    "total_results": 4,
+    "timestamp": "2025-08-07T23:42:26.219838"
+  }
+}

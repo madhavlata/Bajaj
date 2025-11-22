@@ -1,0 +1,60 @@
+{
+  "decision": "APPROVED",
+  "confidence_score": 0.85,
+  "amount": 750000.0,
+  "currency": "INR",
+  "justification": "Comprehensive analysis confirms coverage for the requested medical procedure. All eligibility criteria are satisfied and the calculated amount falls within policy limits.",
+  "reasoning_chain": [
+    "Policy Coverage Analysis: COVERED at 80% rate",
+    "Eligibility Assessment: ELIGIBLE",
+    "Amount Calculation: CALCULATED AMOUNT: ₹750,000",
+    "Final Decision Formulation: APPROVED"
+  ],
+  "supporting_clauses": [
+    {
+      "clause_id": "policy_comprehensive",
+      "clause_text": "Comprehensive medical coverage includes surgical procedures, diagnostic tests, and hospitalization expenses up to policy limits.",
+      "relevance_score": 0.95,
+      "clause_type": "general",
+      "section": "Policy"
+    },
+    {
+      "clause_id": "section_amounts",
+      "clause_text": "Maximum coverage per claim: ₹10,00,000 for surgical procedures with 80% co-payment.",
+      "relevance_score": 0.9,
+      "clause_type": "provision",
+      "section": "Section"
+    },
+    {
+      "clause_id": "clause_eligibility",
+      "clause_text": "Eligible members aged 18-80 with active policy status are covered for medical expenses.",
+      "relevance_score": 0.85,
+      "clause_type": "coverage",
+      "section": "Clause"
+    }
+  ],
+  "exclusions_applied": [],
+  "recommendations": [
+    "Proceed with claim processing and documentation",
+    "Ensure all required medical reports are submitted",
+    "Coordinate with healthcare provider for direct billing if applicable"
+  ],
+  "next_steps": [
+    "Claim will be processed within 7-10 business days",
+    "Payment will be made via registered bank account",
+    "Claim settlement letter will be issued"
+  ],
+  "metadata": {
+    "processing_time_seconds": 2.1,
+    "models_used": [
+      "reasoning_llm",
+      "validation_llm"
+    ],
+    "structured_response_generated_at": "2025-08-08T00:05:05.827485",
+    "processing_pipeline_version": "1.0",
+    "validation_system_version": "1.0",
+    "original_confidence": 0.85,
+    "reasoning_steps_count": 4,
+    "contexts_analyzed": 0
+  }
+}

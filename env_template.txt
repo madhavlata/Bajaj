@@ -1,0 +1,17 @@
+# MongoDB Atlas Configuration
+MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/
+DATABASE_NAME=insurance_rag
+COLLECTION_NAME=policy_chunks
+
+# OpenAI Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Voyage AI Configuration
+VOYAGE_API_KEY=your_voyage_api_key_here
+
+# Hugging Face Configuration (for industry-bert-insurance)
+HUGGINGFACE_TOKEN=your_huggingface_token_here
+
+# Batch Processing Configuration
+BATCH_SIZE=100
+MAX_RETRIES=3

@@ -1,0 +1,25 @@
+{
+  "original_query": "32F, MRI scan in Mumbai, 1 year old insurance policy",
+  "extracted_info": {
+    "demographic": {
+      "age": 32,
+      "gender": "male"
+    },
+    "medical": {
+      "procedure": "MRI scan",
+      "procedure_type": "diagnostic"
+    },
+    "geographic": {
+      "location": "Mumbai",
+      "region_code": "MH-01"
+    },
+    "policy": {
+      "duration": "1 years",
+      "policy_status": "active"
+    },
+    "semantic_query": "Insurance claim for 32F, MRI scan in Mumbai, 1 year old insurance policy",
+    "keyword_query": "32F MRI scan Mumbai year insurance policy"
+  },
+  "extraction_timestamp": "2025-08-07T23:42:26.218316",
+  "mock_extraction": true
+}

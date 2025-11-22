@@ -1,0 +1,38 @@
+# --- Standard Python Items ---
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.pylintrc
+
+# Distribution / packaging
+.Python
+env/
+venv/
+*/.venv/
+
+# Virtual environment directory names (including custom names)
+# Check if "env" or "venv" is used
+.env/
+.venv/
+
+# Environment variables file
+# This is crucial and you already have it, but for clarity:
+.env
+
+# Pip requirements files
+# If you are using a local requirements file for development:
+# requirements.txt 
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# --- IDE and OS Specific ---
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
